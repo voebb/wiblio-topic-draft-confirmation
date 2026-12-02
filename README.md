@@ -1,4 +1,4 @@
-# Topic draft confirmation
+# Wiblio topic draft confirmation
 
 A Discourse theme component offering **Save draft**, **Discard**, and
 **Continue writing** when closing an unfinished new topic. Works with Foundation
@@ -11,14 +11,14 @@ closing retain Discourse's existing behavior.
 
 ## Installation
 
-Install the component archive through **Admin > Appearance > Themes & components**
-and attach it to each theme that should show the dialog. For local development,
-run `discourse_theme watch .` in this directory, create a new component, and attach
-it to the parent theme. No server restart is required.
+Install from the [Git repository](https://github.com/voebb/wiblio-topic-draft-confirmation)
+or upload the component archive through **Admin > Appearance > Themes & components**.
+Attach it to each theme that should show the dialog. For local development,
+run `discourse_theme watch .` in this directory and select the component to sync.
+No server restart is required.
 
-This component has not been published to a remote repository. It must be installed
-and attached separately when upgrading Wiblio from the inline implementation.
-The previous initializer, modal, and translations must be removed from the parent
+When upgrading Wiblio from the inline implementation, check that the component
+is included. Remove the old initializer, modal, and translations from the parent
 theme to avoid registering the behavior twice.
 
 ## Development
@@ -38,7 +38,7 @@ After importing the component into a local Discourse instance, run its browser
 tests from the Discourse root:
 
 ```sh
-bin/qunit --qunit-path /theme-qunit --theme-name topic-draft-confirmation
+bin/qunit --qunit-path /theme-qunit --theme-name wiblio-topic-draft-confirmation
 ```
 
 `test/acceptance/topic-draft-confirmation-test.js` covers saving, discarding,
