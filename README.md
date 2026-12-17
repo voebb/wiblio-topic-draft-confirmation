@@ -1,8 +1,8 @@
-# Wiblio topic draft confirmation
+# Wiblio Topic Draft Confirmation
 
 A Discourse theme component offering **Save draft**, **Discard**, and
 **Continue writing** when closing an unfinished new topic. Works with Foundation
-and Wiblio; neither Wiblio nor zlb-community is a dependency.
+and the Wiblio theme, with or without the Wiblio Community plugin.
 
 Saving waits for pending autosaving and the final save. A failed save or deletion
 keeps the editor content available for retry. Dismissing the dialog keeps the

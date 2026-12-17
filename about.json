@@ -1,6 +1,6 @@
 {
-  "name": "wiblio-topic-draft-confirmation",
+  "name": "Wiblio Topic Draft Confirmation",
   "component": true,
-  "authors": "enstef",
+  "authors": "Wiblio",
   "theme_version": "1.0.0"
 }
